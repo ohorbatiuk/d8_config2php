@@ -1,0 +1,11 @@
+name: D8+ Config Export to PHP array
+type: Administration
+description: Applies recipe for the Config Export to PHP array module.
+install:
+  - config2php
+config:
+  strict: false
+  actions:
+    config2php.settings:
+      simpleConfigUpdate:
+        override: true

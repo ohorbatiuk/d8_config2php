@@ -1,0 +1,9 @@
+{
+    "name": "ohorbatiuk/d8_config2php",
+    "description": "Applies recipe for the Config Export to PHP array module.",
+    "type": "drupal-recipe",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "drupal/config2php": "3.0.3"
+    }
+}
